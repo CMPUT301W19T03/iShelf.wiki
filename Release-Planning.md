@@ -1,10 +1,15 @@
 Release Planning
 <: US could be in previous sprint
 >: US could be in next sprint
+
 Project Part 4
+
 US 01.01.01
+
 US 01.03.01
+
 US 01.04.01
+
 US 01.05.01
 US 01.06.01
 US 01.07.01
