@@ -1,4 +1,4 @@
-##Terminology
+## Terminology
 
 User: Anyone person who is using the app.
 
