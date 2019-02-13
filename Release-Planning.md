@@ -1,96 +1,137 @@
-Release Planning
-"<": US could be in previous sprint
-">": US could be in next sprint
+# Release Planning
+(number) is story point value for individual story
+[number] is story point value for entire sprint
+Each story has a oversimplified description to act as a reminder of the original user story.
+For the full story, please reference "User Stories"
 
 # Project Part 4
 
-US 01.01.01
 
-US 01.03.01
+## Sprint 1 [26]
+US 01.01.01 (1)
+add books
 
-US 01.04.01
+US 01.03.01 (1)
+books have status
 
-US 01.05.01
+US 01.04.01 (2)
+view list of all books (description, status, borrowers
 
-US 01.06.01
+US 01.05.01 (4)
+view books filtered by status
 
-US 01.07.01
+US 01.06.01 (2)
+view/edit books
 
-US 02.01.01
+US 01.07.01 (1)
+delete books
 
-US 03.01.01
+US 02.01.01 (4)
+profile information
 
-US 03.02.01
+US 02.02.01 (2)
+edit profile
 
-US 04.01.01
+US 08.01.01 (2)
+attach photograph
 
-US 04.04.01
+US 08.02.01 (1)
+delete photograph
 
-US 05.01.01
+US 08.03.01 (1)
+view photograph
 
-US 05.02.01
+US 10.04.01 (1)
+view owners rating
 
-US 05.04.01
+US 10.05.01  (1)
+view book condition
+
+US 10.06.01  (1)
+view borrowers rating
+
+US 10.09.01 (2)
+view borrower rating
+
+
+## Sprint 2 [30]
+US 02.03.01 (2)
+find profile by username
+
+US 03.01.01 (8)
+search by keywords
+
+US 03.02.01 (4)
+search results show just available books
+
+US 04.01.01 (2)
+request a book
+
+US 04.02.01 (2)
+view list of requested books
+
+US 04.04.01 (2)
+view all requests on my books
+
+US 05.01.01 (1)
+accept book request
+
+US 05.02.01 (1)
+decline book request
+
+US 05.04.01 (2)
+view list of requested books
+
+US 06.03.01 (2)
+borrower view list of currently borrowed books
+
+US 10.07.01 (2)
+filter books by condition
+
+US 10.08.01 (2)
+filter books by owner rating
 
 
 # Project Part 5
 
-US 01.02.01
 
-## Contact info
+## Sprint 3 [19]
+US 10.01.01 (1)
+rate book
 
-US 02.02.01 <
+US 10.02.01 (1)
+rate owner
 
-US 02.03.01 <
+US 10.03.01 (1)
+rate borrower
 
-## notification
+US 06.01.01 (4)
+owner hand over book by scanning
 
-US 04.02.01
+US 06.02.01 (4)
+borrower recieve book by scanning
 
-US 04.03.01
+US 07.01.01 (4)
+borrower return book by scanning
 
-US 05.03.01
+US 07.02.01 (4)
+owner receive book by scanning
 
-US 06.01.01
 
-US 06.02.01
+## Sprint 4 [16]
+US 09.01.01 (8)
+owner specify geo location
 
-US 06.03.01
+US 09.02.01 (8)
+borrower view geo location
 
-US 07.01.01
 
-US 07.02.01
+## Sprint 5 [16]
+US 01.02.01 (8)
+book description via scanning
 
-## photographs
+US 04.03.01 (4)
+notified of a request
 
-US 08.01.01 <
-
-US 08.02.01 <
-
-US 08.03.01 <
-
-## location
-
-US 09.01.01 <
-
-US 09.02.01 <
-
-## Wow feature
-
-US 10.01.01 <
-
-US 10.02.01 <
-
-US 10.03.01 <
-
-US 10.04.01 <
-
-US 10.05.01 <
-
-US 10.06.01 <
-
-US 10.07.01 <
-
-US 10.08.01 <
-
-US 10.09.01 <
+US 05.03.01 (4)
+notified of accepted requests
