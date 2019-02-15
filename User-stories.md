@@ -1,4 +1,3 @@
-* Story points follow a powers of 2 distribution
 ## User stories:
 US 01.01.01 (1)
 
