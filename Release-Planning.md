@@ -4,10 +4,14 @@
 Each story has a oversimplified description to act as a reminder of the original user story.
 For the full story, please reference "User Stories"
 
-# Project Part 4
+__Format: Spint # [Story Points] - Week assigned__
+
+# Project Part 3 - due Feb 25
+
+# Project Part 4 - due March 11
 
 
-## Sprint 1 [26]
+## Sprint 1 [26] - Week of Feb 25 - March 3
 US 01.01.01 (1)
 add books
 
@@ -54,7 +58,7 @@ US 10.09.01 (2)
 view borrower rating
 
 
-## Sprint 2 [30]
+## Sprint 2 [30] - Week of March 4 - 10
 US 02.03.01 (2)
 find profile by username
 
@@ -92,10 +96,10 @@ US 10.08.01 (2)
 filter books by owner rating
 
 
-# Project Part 5
+# Project Part 5 - due April 1
 
 
-## Sprint 3 [19]
+## Sprint 3 [19] - Week of March 11 - 17
 US 10.01.01 (1)
 rate book
 
@@ -118,7 +122,7 @@ US 07.02.01 (4)
 owner receive book by scanning
 
 
-## Sprint 4 [16]
+## Sprint 4 [16] - Week of March 18 - 24
 US 09.01.01 (8)
 owner specify geo location
 
@@ -126,7 +130,7 @@ US 09.02.01 (8)
 borrower view geo location
 
 
-## Sprint 5 [16]
+## Sprint 5 [16] - Week 25 - 31
 US 01.02.01 (8)
 book description via scanning
 
