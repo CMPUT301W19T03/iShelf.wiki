@@ -226,6 +226,7 @@ As a owner, I want to be able to rate a borrower after I have received a book I 
 
 - the owner wants to rate their overall interaction with the borrower.
 
+`
 > +----------------------+----------------------------------------------------------------------------+
 > | Use Case Name        | 10.03.01                                                                   |
 > +======================+============================================================================+
@@ -248,7 +249,7 @@ As a owner, I want to be able to rate a borrower after I have received a book I 
 > | Exception            | 6. The owner does not want to rate the borrower, in which case no rating   |
 > |                      | no rating is saved                                                         |
 > +----------------------+----------------------------------------------------------------------------+
-
+`
 
 
 US 10.04.01 (1)
