@@ -1,52 +1,51 @@
-`
-  +----------------------+-----------------------------------------------------+
- 
- | Use Case Name        | 10.03.01                                            |
+ > +----------------------+-----------------------------------------------------+
 
-  +======================+=====================================================+
+ > | Use Case Name        | 10.03.01                                            |
 
-  | Participating Actors | Book Owner                                          |
+ > +======================+=====================================================+
 
-  +----------------------+-----------------------------------------------------+
+ > | Participating Actors | Book Owner                                          |
 
-  | Goal                 | Rate the borrower of the book                       |
+ > +----------------------+-----------------------------------------------------+
 
-  +----------------------+-----------------------------------------------------+
+ > | Goal                 | Rate the borrower of the book                       |
 
-  | Trigger              | The owner presses the accept button after the       |
+ > +----------------------+-----------------------------------------------------+
 
-  |                      | borrower returns the book                           |
+ > | Trigger              | The owner presses the accept button after the       |
 
-  +----------------------+-----------------------------------------------------+
+ > |                      | borrower returns the book                           |
 
-  | Precondition         | The borrower has borrower a book from the owner.    |
+ > +----------------------+-----------------------------------------------------+
 
-  +----------------------+-----------------------------------------------------+
+ > | Precondition         | The borrower has borrower a book from the owner.    |
 
-  | Postcondition        | The owner's rating of the borrower has been         |
+ > +----------------------+-----------------------------------------------------+
 
-  |                      | added to the borrowers ratings                      |
+ > | Postcondition        | The owner's rating of the borrower has been         |
 
-  +----------------------+-----------------------------------------------------+
+ > |                      | added to the borrowers ratings                      |
 
-  | Basic Flow           | 1. The borrower presses the return button           |
+ > +----------------------+-----------------------------------------------------+
 
-  |                      | 2. The owner presses the accept button              |
+ > | Basic Flow           | 1. The borrower presses the return button           |
 
-  |                      | 3. The owner is prompted to rate the overall        |
+ > |                      | 2. The owner presses the accept button              |
 
-  |                      | experience with the borrower                        |
+ > |                      | 3. The owner is prompted to rate the overall        |
 
-  |                      | 4. The owner is also prompted to leave an           |
+ > |                      | experience with the borrower                        |
 
-  |                      | optional comment                                    |
+ > |                      | 4. The owner is also prompted to leave an           |
 
-  |                      | 5. The new rating is saved to the borrowers profile |
+ > |                      | optional comment                                    |
 
-  +----------------------+-----------------------------------------------------+
+ > |                      | 5. The new rating is saved to the borrowers profile |
 
-  | Exception            | 6. The owner does not want to rate the borrower,    |
+ > +----------------------+-----------------------------------------------------+
 
-  |                      | in which case no rating no rating is saved          |
+ > | Exception            | 6. The owner does not want to rate the borrower,    |
 
-  +----------------------+-----------------------------------------------------+
+ > |                      | in which case no rating no rating is saved          |
+
+ > +----------------------+-----------------------------------------------------+
