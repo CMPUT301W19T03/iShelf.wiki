@@ -242,11 +242,15 @@ As a borrower, I want to be able to see the condition rating of a book when view
 
 - the borrower wants to be able to choose which books to borrow based on their condition.
 
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case_5.png)
+
 US 10.06.01  (1)
 
 As a user, I want to be able to see a borrowers rating when viewing their profile.
 
 - a user wants to know a borrowers rating when looking at their profile.
+
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case_6.png)
 
 US 10.07.01 (2)
 
