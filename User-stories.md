@@ -210,11 +210,15 @@ As a borrower, I want to be able to rate the condition of a book after returning
 
 - The borrower wants to communicate the overall condition of a book they have lent
 
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case1.png)
+
 US 10.02.01 (1)
 
 As a borrower, I want to be able to rate the owner after returning a book.
 
 - the borrower wants to rate their overall interaction with a book owner
+
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case2.png)
 
 US 10.03.01 (1)
 
