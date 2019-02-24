@@ -258,11 +258,15 @@ As a borrower, I want to be able to filter potential books by their condition ra
 
 - a book in bad condition would be hard to read if it has pages missing, pen marks, etc.
 
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case_7.png)
+
 US 10.08.01 (2)
 
 As a borrower, I want to be able to filter potential books by their owner’s rating.
 
 - don’t want to borrow from any creeps or people who don’t shower or other such conditions
+
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/use_case_8.png)
 
 US 10.09.01 (2)
 
