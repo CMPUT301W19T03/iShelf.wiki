@@ -36,13 +36,13 @@ profile information
 US 02.02.01 (2) **JG**
 edit profile
 
-US 08.01.01 (2)
+US 08.01.01 (2) **FA**
 attach photograph
 
-US 08.02.01 (1)
+US 08.02.01 (1) **FA**
 delete photograph
 
-US 08.03.01 (1)
+US 08.03.01 (1) **FA**
 view photograph
 
 US 10.04.01 (1)
