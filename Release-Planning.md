@@ -12,28 +12,28 @@ __Format: Spint # [Story Points] - Week assigned__
 
 
 ## Sprint 1 [26] - Week of Feb 25 - March 3
-US 01.01.01 (1)
+US 01.01.01 (1) **MM**
 add books
 
-US 01.03.01 (1)
+US 01.03.01 (1) **MM**
 books have status
 
-US 01.04.01 (2)
+US 01.04.01 (2) **EL**
 view list of all books (description, status, borrowers
 
-US 01.05.01 (4)
+US 01.05.01 (4) **EL**
 view books filtered by status
 
-US 01.06.01 (2)
+US 01.06.01 (2) **MM**
 view/edit books
 
-US 01.07.01 (1)
+US 01.07.01 (1) **MM**
 delete books
 
-US 02.01.01 (4)
+US 02.01.01 (4) **JG**
 profile information
 
-US 02.02.01 (2)
+US 02.02.01 (2) **JG**
 edit profile
 
 US 08.01.01 (2)
