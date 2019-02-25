@@ -273,3 +273,4 @@ US 10.09.01 (2)
 As an owner, I want to be able to see borrower ratings when selecting a borrower to lend a book to.
 
 - don’t want to lend to shady characters who steal books
+![](https://github.com/CMPUT301W19T03/iShelf/blob/master/doc/US%2010.09.01.png)
