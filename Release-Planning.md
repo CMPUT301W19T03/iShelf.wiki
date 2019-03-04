@@ -40,6 +40,7 @@ US 03.02.01 (4) **FA**
 search results show just available books
 
 Randal - Firebase implementation of methods
+
 rmnattas - Sign in activity
 
 ## Sprint 2 [35] - Week of March 4 - 10
