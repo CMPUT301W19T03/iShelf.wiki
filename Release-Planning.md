@@ -67,7 +67,7 @@ view borrowers rating
 US 10.09.01 (2) **JG**
 view borrower rating
 
-US 03.01.01 (8) **ytl**
+US 03.01.01 (8) **EL**
 search by keywords
 
 US 04.01.01 (2)
