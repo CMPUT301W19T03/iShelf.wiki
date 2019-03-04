@@ -45,6 +45,7 @@ rmnattas - Sign in activity
 
 ## Sprint 2 [35] - Week of March 4 - 10
 Faisal - App Bar
+Mehrab- Integration of add book, view book, my book, borrow book
 
 US 02.03.01 (2) **JG**
 find profile by username
@@ -88,10 +89,10 @@ accept book request
 US 05.02.01 (1) **RK**
 decline book request
 
-US 05.04.01 (2)
+US 05.04.01 (2)**MM**
 view list of requested books
 
-US 06.03.01 (2)
+US 06.03.01 (2)**MM**
 borrower view list of currently borrowed books
 
 US 10.07.01 (2)
