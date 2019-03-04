@@ -73,10 +73,10 @@ search by keywords
 US 04.01.01 (2)
 request a book
 
-US 04.02.01 (2) **RK**
+US 04.02.01 (2)
 view list of requested books
 
-US 04.04.01 (2) 
+US 04.04.01 (2) **RK**
 view all requests on my books
 
 US 05.01.01 (1) **RK**
