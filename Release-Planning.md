@@ -40,7 +40,7 @@ US 03.02.01 (4) **FA**
 search results show just available books
 
 ## Sprint 2 [35] - Week of March 4 - 10
-US 02.03.01 (2)
+US 02.03.01 (2) **JG**
 find profile by username
 
 US 08.01.01 (2)
@@ -52,16 +52,16 @@ delete photograph
 US 08.03.01 (1)
 view photograph
 
-US 10.04.01 (1)
+US 10.04.01 (1) **JG**
 view owners rating
 
 US 10.05.01  (1)
 view book condition
 
-US 10.06.01  (1)
+US 10.06.01  (1) **JG**
 view borrowers rating
 
-US 10.09.01 (2)
+US 10.09.01 (2) **JG**
 view borrower rating
 
 US 03.01.01 (8)
