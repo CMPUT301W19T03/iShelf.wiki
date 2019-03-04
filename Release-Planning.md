@@ -36,13 +36,20 @@ profile information
 US 02.02.01 (2) **JG**
 edit profile
 
-US 08.01.01 (2) **FA**
+US 03.02.01 (4) **FA**
+search results show just available books
+
+## Sprint 2 [30] - Week of March 4 - 10
+US 02.03.01 (2)
+find profile by username
+
+US 08.01.01 (2)
 attach photograph
 
-US 08.02.01 (1) **FA**
+US 08.02.01 (1)
 delete photograph
 
-US 08.03.01 (1) **FA**
+US 08.03.01 (1)
 view photograph
 
 US 10.04.01 (1)
@@ -57,16 +64,8 @@ view borrowers rating
 US 10.09.01 (2)
 view borrower rating
 
-
-## Sprint 2 [30] - Week of March 4 - 10
-US 02.03.01 (2)
-find profile by username
-
 US 03.01.01 (8)
 search by keywords
-
-US 03.02.01 (4)
-search results show just available books
 
 US 04.01.01 (2)
 request a book
