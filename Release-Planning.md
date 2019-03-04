@@ -43,6 +43,8 @@ Randal - Firebase implementation of methods
 rmnattas - Sign in activity
 
 ## Sprint 2 [35] - Week of March 4 - 10
+Faisal - App Bar
+
 US 02.03.01 (2) **JG**
 find profile by username
 
