@@ -74,10 +74,10 @@ view borrower rating
 US 03.01.01 (8) **EL**
 search by keywords
 
-US 04.01.01 (2)
+US 04.01.01 **rmnattas** (2)
 request a book
 
-US 04.02.01 (2)
+US 04.02.01 **rmnattas** (2)
 view list of requested books
 
 US 04.04.01 (2) **RK**
