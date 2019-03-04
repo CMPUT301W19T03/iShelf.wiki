@@ -11,7 +11,7 @@ __Format: Spint # [Story Points] - Week assigned__
 # Project Part 4 - due March 11
 
 
-## Sprint 1 [26] - Week of Feb 25 - March 3
+## Sprint 1 [21] - Week of Feb 25 - March 3
 US 01.01.01 (1) **MM**
 add books
 
@@ -39,7 +39,7 @@ edit profile
 US 03.02.01 (4) **FA**
 search results show just available books
 
-## Sprint 2 [30] - Week of March 4 - 10
+## Sprint 2 [35] - Week of March 4 - 10
 US 02.03.01 (2)
 find profile by username
 
