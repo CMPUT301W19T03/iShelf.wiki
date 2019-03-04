@@ -53,13 +53,13 @@ rmnattas - Firebase integration of all Sprint 2 US
 US 02.03.01 (2) **JG**
 find profile by username
 
-US 08.01.01 (2)
+US 08.01.01 (2) **FA**
 attach photograph
 
-US 08.02.01 (1)
+US 08.02.01 (1) **FA**
 delete photograph
 
-US 08.03.01 (1)
+US 08.03.01 (1) **FA**
 view photograph
 
 US 10.04.01 (1) **JG**
