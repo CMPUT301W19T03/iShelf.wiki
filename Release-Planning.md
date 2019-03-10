@@ -41,14 +41,14 @@ search results show just available books
 
 Randal - Firebase implementation of methods
 
-rmnattas - Sign in activity
+**rmnattas** - Sign in activity
 
 ## Sprint 2 [35] - Week of March 4 - 10
 Faisal - App Bar
 
 Mehrab- Integration of add book, view book, my book, borrow book
 
-rmnattas - Firebase integration of all Sprint 2 US
+**rmnattas** - Firebase integration of all Sprint 2 US
 
 US 02.03.01 (2) **JG**
 find profile by username
@@ -77,7 +77,7 @@ view borrower rating
 US 03.01.01 (8) **EL**
 search by keywords
 
-US 04.01.01 (2) **rmnattas**
+US 04.01.01 (2) 
 request a book
 
 US 04.02.01 (2) **MM**
