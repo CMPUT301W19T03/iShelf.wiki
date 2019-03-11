@@ -65,9 +65,6 @@ view photograph
 US 10.04.01 (1) **JG**
 view owners rating
 
-US 10.05.01  (1)
-view book condition
-
 US 10.06.01  (1) **JG**
 view borrowers rating
 
@@ -109,6 +106,9 @@ filter books by owner rating
 
 
 ## Sprint 3 [19] - Week of March 11 - 17
+US 10.05.01  (1)
+view book condition
+
 US 10.01.01 (1)
 rate book
 
