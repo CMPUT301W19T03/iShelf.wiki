@@ -43,7 +43,7 @@ Randal - Firebase implementation of methods
 
 **rmnattas** - Sign in activity
 
-## Sprint 2 [35] - Week of March 4 - 10
+## Sprint 2 [30] - Week of March 4 - 10
 App Bar - **Faisal**
 
 Integration of add book, view book, my book, borrow book - **Mehrab**
@@ -95,17 +95,19 @@ view list of requested books
 US 06.03.01 (2)**MM**
 borrower view list of currently borrowed books
 
+
+
+
+# Project Part 5 - due April 1
+
+
+## Sprint 3 [24] - Week of March 11 - 17
 US 10.07.01 (2)
 filter books by condition
 
 US 10.08.01 (2)
 filter books by owner rating
 
-
-# Project Part 5 - due April 1
-
-
-## Sprint 3 [19] - Week of March 11 - 17
 US 10.05.01  (1)
 view book condition
 
