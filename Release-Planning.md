@@ -44,11 +44,11 @@ Randal - Firebase implementation of methods
 **rmnattas** - Sign in activity
 
 ## Sprint 2 [35] - Week of March 4 - 10
-Faisal - App Bar
+App Bar - **Faisal**
 
-Mehrab- Integration of add book, view book, my book, borrow book
+Integration of add book, view book, my book, borrow book - **Mehrab**
 
-**rmnattas** - Firebase integration of all Sprint 2 US
+Firebase integration of all Sprint 2 US - **rmnattas**
 
 US 02.03.01 (2) **JG**
 find profile by username
