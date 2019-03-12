@@ -121,16 +121,16 @@ rate owner
 US 10.03.01 (1) **JG**
 rate borrower
 
-US 06.01.01 (4)
+US 06.01.01 (4) **Mehrab**
 owner hand over book by scanning
 
-US 06.02.01 (4)
+US 06.02.01 (4) **Mehrab**
 borrower recieve book by scanning
 
-US 07.01.01 (4)
+US 07.01.01 (4) **Faisal**
 borrower return book by scanning
 
-US 07.02.01 (4)
+US 07.02.01 (4) **Faisal**
 owner receive book by scanning
 
 
