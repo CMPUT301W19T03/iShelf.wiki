@@ -102,9 +102,12 @@ borrower view list of currently borrowed books
 
 
 ## Sprint 3 [24] - Week of March 11 - 17
-UI 
-UML
-JavaDocs/Comments
+
+UI, UML, JavaDocs/Comments **Evan**
+
+List of Requests **Randal**
+
+Requests tab **rmnattas**
 
 US 10.05.01  (1) **JG**
 view book condition
