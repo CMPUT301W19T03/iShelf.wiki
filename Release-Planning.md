@@ -102,22 +102,20 @@ borrower view list of currently borrowed books
 
 
 ## Sprint 3 [24] - Week of March 11 - 17
-US 10.07.01 (2)
-filter books by condition
+UI 
+UML
+JavaDocs/Comments
 
-US 10.08.01 (2)
-filter books by owner rating
-
-US 10.05.01  (1)
+US 10.05.01  (1) **JG**
 view book condition
 
-US 10.01.01 (1)
+US 10.01.01 (1) **JG**
 rate book
 
-US 10.02.01 (1)
+US 10.02.01 (1) **JG**
 rate owner
 
-US 10.03.01 (1)
+US 10.03.01 (1) **JG**
 rate borrower
 
 US 06.01.01 (4)
@@ -134,6 +132,12 @@ owner receive book by scanning
 
 
 ## Sprint 4 [16] - Week of March 18 - 24
+US 10.07.01 (2)
+filter books by condition
+
+US 10.08.01 (2)
+filter books by owner rating
+
 US 09.01.01 (8)
 owner specify geo location
 
