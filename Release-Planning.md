@@ -141,10 +141,10 @@ filter books by condition
 US 10.08.01 (2) 
 filter books by owner rating
 
-US 09.01.01 (8) **rmattas**
+US 09.01.01 (8) **rmnattas**
 owner specify geo location
 
-US 09.02.01 (8) **rmattas**
+US 09.02.01 (8) **rmnattas**
 borrower view geo location
 
 ## Sprint 5 [16] - Week 25 - 31
