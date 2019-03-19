@@ -134,7 +134,7 @@ US 07.02.01 (4) **Faisal**
 owner receive book by scanning
 
 
-## Sprint 4 [16] - Week of March 18 - 24
+## Sprint 4 [36] - Week of March 18 - 24
 US 10.07.01 (2) **Mehrab**
 filter books by condition
 
@@ -147,8 +147,6 @@ owner specify geo location
 US 09.02.01 (8) 
 borrower view geo location
 
-
-## Sprint 5 [16] - Week 25 - 31
 US 01.02.01 (8)
 book description via scanning
 
@@ -157,3 +155,5 @@ notified of a request
 
 US 05.03.01 (4)
 notified of accepted requests
+
+## Sprint 5 [16] - Week 25 - 31
