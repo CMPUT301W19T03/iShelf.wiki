@@ -1,4 +1,5 @@
 # Lab Presentation
+## Author : Randal Kimpinski
 
 ## Basic Profile and Book adding
 
