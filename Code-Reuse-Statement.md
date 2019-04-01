@@ -29,16 +29,19 @@ https://developers.google.com/books/docs/v1/getting_started
 
 For picking an image from your library:
 https://stackoverflow.com/questions/35028251/android-how-to-select-an-image-from-a-file-manager-after-clicking-on-a-button
-* User: Ahsan Kamal
-* I changed the code a bit
+
+User: Ahsan Kamal
+I changed the code a bit
 
 For filtering a RecyclerView:
 https://stackoverflow.com/questions/11619874/how-to-implement-getfilter-on-a-baseadapter
+
 User: Omar Abdan
-* I changed the code a bit 
+I changed the code a bit 
 https://stackoverflow.com/questions/30398247/how-to-filter-a-recyclerview-with-a-searchview
+
 User: sagits
-* I changed the code a bit
+I changed the code a bit
 
 For using Camera2:
 https://android.jlelse.eu/the-least-you-can-do-with-camera2-api-2971c8c81b8b
