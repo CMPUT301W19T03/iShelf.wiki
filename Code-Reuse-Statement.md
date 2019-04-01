@@ -31,15 +31,17 @@ For picking an image from your library:
 https://stackoverflow.com/questions/35028251/android-how-to-select-an-image-from-a-file-manager-after-clicking-on-a-button
 
 User: Ahsan Kamal
+
 I changed the code a bit
 
 For filtering a RecyclerView:
-https://stackoverflow.com/questions/11619874/how-to-implement-getfilter-on-a-baseadapter
 
+https://stackoverflow.com/questions/11619874/how-to-implement-getfilter-on-a-baseadapter
 User: Omar Abdan
 I changed the code a bit 
-https://stackoverflow.com/questions/30398247/how-to-filter-a-recyclerview-with-a-searchview
 
+
+https://stackoverflow.com/questions/30398247/how-to-filter-a-recyclerview-with-a-searchview
 User: sagits
 I changed the code a bit
 
