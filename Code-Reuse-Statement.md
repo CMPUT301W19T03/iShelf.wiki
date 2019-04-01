@@ -45,6 +45,7 @@ https://android.jlelse.eu/the-least-you-can-do-with-camera2-api-2971c8c81b8b
 
 For StackOverflow:
 Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
-/////
+
+
 For Google Documentation:
 Apache 2.0 License
